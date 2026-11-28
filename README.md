@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="./assets/gintoki.gif" width="240" alt="Gintoki" />
+  <img src="./assets/gintoki.gif" width="220" alt="Gintoki" />
 </p>
 
 <p align="center">
-  <img src="./assets/hero.svg" alt="Abhyodaya Pratap Singh — AI / Backend / Software Engineer · AIR 33 AFCAT 2 2026" width="100%" />
+  <img src="./assets/arcade-header.svg" alt="Abhyodaya Pratap Singh — AI · Backend · Software Engineer · AIR 33 AFCAT 2 2026" width="100%" />
 </p>
 
 <p align="center">
