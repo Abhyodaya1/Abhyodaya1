@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/arcade-header.svg" alt="Abhyodaya Pratap Singh — AI · Backend · Software Engineer · AIR 33 AFCAT 2 2026" width="100%" />
+  <img src="./assets/arcade-header.svg" alt="Abhyodaya Pratap Singh — AI · Backend · Software Engineer · AIR 33 AFCAT 1 2026" width="100%" />
 </p>
 
 <p align="center">
@@ -14,6 +14,17 @@
   <a href="mailto:abhyodayasingh00@gmail.com">Email</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://github.com/Abhyodaya1">GitHub</a>
+</p>
+
+<p align="center">
+  <sub>
+    <a href="#highlights">Highlights</a> &nbsp;/&nbsp;
+    <a href="#language-telemetry">Languages</a> &nbsp;/&nbsp;
+    <a href="#featured-projects">Projects</a> &nbsp;/&nbsp;
+    <a href="#experience">Experience</a> &nbsp;/&nbsp;
+    <a href="#tech-stack">Stack</a> &nbsp;/&nbsp;
+    <a href="#beyond-code">Beyond Code</a>
+  </sub>
 </p>
 
 > **AI / Backend / Software Engineer** · B.Tech CSE, MMMUT Gorakhpur (2022–2026)  
@@ -29,7 +40,30 @@
 - **47% faster app launch** with a **99.9% crash-free rate** across production Android and iOS releases.
 - Built **Shortify** (AI-powered YouTube Shorts automation) and **MeetMind** (evidence-grounded meeting intelligence with typed LLM contracts and hybrid evals).
 - **98.22% validation accuracy** on a real-time Indian Sign Language classifier, at **~18 ms per prediction**.
-- **AIR 33 in AFCAT 2 2026**, recommended by **1 AFSB Dehradun**.
+- **AIR 33 in AFCAT 1 2026**, recommended by **1 AFSB Dehradun**.
+
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
+
+### Language Telemetry
+
+<p align="center">
+  <img src="./assets/languages.svg" alt="Animated circular language telemetry across 15 languages" width="100%" />
+</p>
+
+<details>
+  <summary>View full 15-language breakdown across public repositories</summary>
+
+| Language | Share | Volume |
+| :--- | :--- | :--- |
+| `TypeScript` | 59.1% | 1,899,164 bytes |
+| `Python` | 35.0% | 1,124,225 bytes |
+| `JavaScript` | 4.0% | 128,404 bytes |
+| `CSS` | 1.0% | 31,503 bytes |
+| `Kotlin` · `C++` · `Ruby` · `Swift` · `Objective-C` · `Dockerfile` · `HTML` · `CMake` · `Objective-C++` · `PowerShell` · `Batchfile` | 0.9% | 29,212 bytes |
+
+</details>
 
 <p align="center">
   <img src="./assets/divider.svg" alt="" width="100%" />
@@ -46,6 +80,18 @@
 | **[FlightOps](https://github.com/Abhyodaya1/node_js_project)** | `Node.js` · `MySQL` · `MongoDB` · `Redis` | Airline reservation backend split into microservices, with a hybrid SQL/NoSQL data tier, centralized API routing, and Redis rate limiting. |
 | **[FrameFlow](https://github.com/Abhyodaya1/FrameFlow)** | `React Native` · `TypeScript` · `PostgreSQL` | Video-sharing mobile app with virtualized feeds, smooth playback, JWT auth, media compression, and cloud storage. |
 
+<details>
+  <summary>Explore architecture & engineering notes for each project</summary>
+
+- **Shortify:** Combines AI-driven clip discovery, transcript-based hook generation, intelligent captions, SEO-optimized metadata, customizable video styles, and high-performance FFmpeg rendering.
+- **MeetMind:** Typed Pydantic contracts at every stage, prompt-aware token chunking, deterministic evidence validation & repair, cross-meeting RAG with speaker/meeting filters, and separate hybrid evals (`25/25` tests passing).
+- **ORbit:** Peer-to-peer WebRTC media paired with Socket.IO state synchronization, resilient reconnect pipelines, and Dockerized deployment on Oracle Cloud Infrastructure.
+- **ISL Translator:** MediaPipe hand-landmark extraction paired with a fine-tuned MobileNetV2 classifier (`98.22%` validation accuracy, `~18 ms` inference), served via Flask and React.
+- **FlightOps:** Microservice boundaries for booking workflows and concurrency, combining MySQL + MongoDB with centralized API routing and Redis rate limiting.
+- **FrameFlow:** Mobile-first video feed built with virtualized lists, smooth playback, JWT authentication, media compression, and cloud storage.
+
+</details>
+
 <p align="center">
   <img src="./assets/divider.svg" alt="" width="100%" />
 </p>
@@ -55,16 +101,16 @@
 **Software Engineer Intern · CLAW LegalTech**  
 *May 2025 – Mar 2026 · React Native · Next.js · TypeScript · Express.js · Firebase*
 
-- Built the Android app, then the iOS app from the same codebase, and shipped and maintained both. Added offline support, caching, responsive UI, and Firebase push notifications.
-- FlashList and lazy loading cut launch time by **47%**, with a **99.9% crash-free rate**.
-- Wrote cron jobs that process large LLM-extracted JSON of High Court case and clause data, storing it court-wise and state-wise for fast lookup.
-- Built the clause-lookup API, a mail API for case clause history, and a weekly job-alert mailer matching openings to lawyers and advocate firms.
-- Built document-classification screens for legal contracts, raising pipeline coverage by **30%**, and contributed to the Next.js web frontend. Received a **Pre-Placement Offer**.
+- Built and shipped both Android and iOS apps from a single React Native codebase, cutting launch time by **47%** with a **99.9% crash-free rate** and receiving a **Pre-Placement Offer**.
+- Built backend cron pipelines for High Court case/clause JSON, clause-lookup & mail APIs, weekly job-alert mailers, and document-classification screens (**+30%** pipeline coverage).
 
-**Freelance Software Engineer · SnapeSage**  
-*Oct – Nov 2025 · React Native · Node.js · PostgreSQL · Redis*
+<details>
+  <summary>View detailed engineering breakdown at CLAW LegalTech &amp; SnapeSage</summary>
 
-- Shipped a cross-platform mobile app and admin dashboard. Designed PostgreSQL schemas, added Redis caching, and integrated Razorpay payments.
+- **CLAW LegalTech (May 2025 – Mar 2026):** Added offline support, caching, responsive UI, and Firebase push notifications; used FlashList and lazy loading for the 47% launch speedup; wrote cron jobs organizing LLM-extracted High Court case and clause JSON court-wise and state-wise; built the clause-lookup API, case clause history mail API, weekly job-alert mailer, and contributed to the Next.js web frontend.
+- **SnapeSage · Freelance Software Engineer (Oct – Nov 2025):** Shipped a cross-platform mobile app and admin dashboard using React Native, Node.js, PostgreSQL, and Redis; designed PostgreSQL schemas, added Redis caching, and integrated Razorpay payments.
+
+</details>
 
 <p align="center">
   <img src="./assets/divider.svg" alt="" width="100%" />
@@ -87,7 +133,7 @@
 
 ### Recognition
 
-- **AIR 33 — AFCAT 2 2026** · Recommended by **1 AFSB Dehradun**
+- **AIR 33 — AFCAT 1 2026** · Recommended by **1 AFSB Dehradun**
 - **NPTEL Gold Medal** — Introduction to Machine Learning
 - **2nd Place** — Smart India Hackathon (internal round)
 - **Top 10** — Devfolio × NSUT BFF Hackathon
@@ -99,7 +145,7 @@
 
 ### Beyond Code
 
-I cleared **AFCAT 2 2026** with **All India Rank 33 (AIR 33)** and was recommended by **1 AFSB Dehradun**, after clearing CDS and AFCAT. I was on track to become a fighter pilot in the Indian Air Force. That path ended differently than planned, and I came back to engineering with more discipline and focus. I also play football at university and district level.
+I cleared **AFCAT 1 2026** with **All India Rank 33 (AIR 33)** and was recommended by **1 AFSB Dehradun**, after clearing CDS and AFCAT. I was on track to become a fighter pilot in the Indian Air Force. That path ended differently than planned, and I came back to engineering with more discipline and focus. I also play football at university and district level.
 
 <p align="center">
   <img src="./assets/footer.svg" alt="" width="100%" />
