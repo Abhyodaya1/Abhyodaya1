@@ -1,34 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 96" width="100%" height="96" fill="none">
-  <defs>
-    <linearGradient id="waveGrad1" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.5" />
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
-    </linearGradient>
-    <linearGradient id="waveGrad2" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#818CF8" stop-opacity="0" />
-      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.35" />
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
-    </linearGradient>
-  </defs>
-
-  <path stroke="url(#waveGrad1)" stroke-width="1.5" fill="none">
-    <animate attributeName="d"
-      values="M0,48 C225,20 350,76 450,48 C550,20 675,76 900,48;
-              M0,48 C225,76 350,20 450,48 C550,76 675,20 900,48;
-              M0,48 C225,20 350,76 450,48 C550,20 675,76 900,48"
-      dur="7s" repeatCount="indefinite" />
-  </path>
-
-  <path stroke="url(#waveGrad2)" stroke-width="1" fill="none">
-    <animate attributeName="d"
-      values="M0,52 C200,74 370,26 450,52 C530,74 700,26 900,52;
-              M0,52 C200,26 370,74 450,52 C530,26 700,74 900,52;
-              M0,52 C200,74 370,26 450,52 C530,74 700,26 900,52"
-      dur="9s" repeatCount="indefinite" />
-  </path>
-
-  <text x="450" y="82" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-style="italic" fill="#64748B">
-    "Sometimes I build things that don't need to exist — experiments, systems internals, and whatever I'm curious about."
-  </text>
+<svg width="840" height="72" viewBox="0 0 840 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="839" height="71" rx="10" fill="#0D1117" stroke="#21262D" />
+  <circle cx="32" cy="36" r="3" fill="#58A6FF">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="32" cy="36" r="3" fill="none" stroke="#58A6FF" stroke-width="1">
+    <animate attributeName="r" values="3;8;3" dur="2.4s" repeatCount="indefinite" />
+    <animate attributeName="stroke-opacity" values="0.7;0;0.7" dur="2.4s" repeatCount="indefinite" />
+  </circle>
+  <text x="46" y="40" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="0.8">BUILT WITH CLARITY &amp; RESILIENCE</text>
+  <text x="808" y="40" text-anchor="end" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="0.8">ABHYODAYA PRATAP SINGH · @ABHYODAYA1</text>
 </svg>
