@@ -18,9 +18,9 @@
 
 <p align="center">
   <sub>
+    <a href="#featured-projects">Select Stage [01–06]</a> &nbsp;/&nbsp;
     <a href="#highlights">High Scores</a> &nbsp;/&nbsp;
     <a href="#language-telemetry">Languages</a> &nbsp;/&nbsp;
-    <a href="#featured-projects">Select Stage [01–06]</a> &nbsp;/&nbsp;
     <a href="#experience">Mission Log</a> &nbsp;/&nbsp;
     <a href="#tech-stack">Loadout</a> &nbsp;/&nbsp;
     <a href="#beyond-code">Backstory</a>
@@ -34,6 +34,37 @@
   <img src="./assets/divider.svg" alt="" width="100%" />
 </p>
 
+### Featured Projects
+
+<p align="center">
+  <img src="./assets/projects-showcase.svg" alt="Featured Projects: Shortify, ORbit, MeetMind, ISL Translator" width="100%" />
+</p>
+
+| Stage | Project | Stack | Overview |
+| :--- | :--- | :--- | :--- |
+| `01` | **[Shortify](https://github.com/Abhyodaya1/Shortify)** | `Python` · `TypeScript` · `FFmpeg` | AI-powered YouTube Shorts automation. Turns long videos into ready-to-publish shorts with clip discovery, transcript-based hooks, captions, SEO metadata, custom styles, and FFmpeg rendering. |
+| `02` | **[ORbit](https://github.com/Abhyodaya1/ORbit)** | `Next.js` · `Node.js` · `WebRTC` · `Docker` | Private 1:1 platform with peer-to-peer audio/video, synchronized multiplayer games, and chat, built for low-latency sync and resilient reconnects on OCI. |
+| `03` | **[MeetMind](https://github.com/Abhyodaya1/MeetMind)** | `Python` · `Pydantic` · `Whisper` · `RAG` | Evidence-grounded meeting intelligence. Turns meeting audio and visual material into summaries, decisions, action items with owners, speaker-attributed transcripts, and cross-meeting Q&A with hybrid evals. |
+| `04` | **[ISL Translator](https://github.com/Abhyodaya1/ISLTranslator.app)** | `Python` · `MediaPipe` · `MobileNetV2` · `Flask` | Real-time Indian Sign Language translation. MediaPipe hand landmarks feed a fine-tuned MobileNetV2 classifier: 98.22% validation accuracy and ~18 ms per prediction. |
+| `05` | **[FlightOps](https://github.com/Abhyodaya1/node_js_project)** | `Node.js` · `MySQL` · `MongoDB` · `Redis` | Airline reservation backend split into microservices, with a hybrid SQL/NoSQL data tier, centralized API routing, and Redis rate limiting. |
+| `06` | **[FrameFlow](https://github.com/Abhyodaya1/FrameFlow)** | `React Native` · `TypeScript` · `PostgreSQL` | Video-sharing mobile app with virtualized feeds, smooth playback, JWT auth, media compression, and cloud storage. |
+
+<details>
+  <summary>Explore architecture &amp; engineering notes for each stage</summary>
+
+- **Stage 01 · Shortify:** Combines AI-driven clip discovery, transcript-based hook generation, intelligent captions, SEO-optimized metadata, customizable video styles, and high-performance FFmpeg rendering.
+- **Stage 02 · ORbit:** Peer-to-peer WebRTC media paired with Socket.IO state synchronization, resilient reconnect pipelines, and Dockerized deployment on Oracle Cloud Infrastructure.
+- **Stage 03 · MeetMind:** Typed Pydantic contracts at every stage, prompt-aware token chunking, deterministic evidence validation & repair, cross-meeting RAG with speaker/meeting filters, and separate hybrid evals (`25/25` tests passing).
+- **Stage 04 · ISL Translator:** MediaPipe hand-landmark extraction paired with a fine-tuned MobileNetV2 classifier (`98.22%` validation accuracy, `~18 ms` inference), served via Flask and React.
+- **Stage 05 · FlightOps:** Microservice boundaries for booking workflows and concurrency, combining MySQL + MongoDB with centralized API routing and Redis rate limiting.
+- **Stage 06 · FrameFlow:** Mobile-first video feed built with virtualized lists, smooth playback, JWT authentication, media compression, and cloud storage.
+
+</details>
+
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
+
 ### Highlights
 
 <p align="center">
@@ -42,8 +73,7 @@
 
 - Shipped a React Native app to the Google Play Store and Apple App Store at **CLAW LegalTech**, and received a **Pre-Placement Offer**.
 - **47% faster app launch** with a **99.9% crash-free rate** across production Android and iOS releases.
-- Built **Shortify** (AI-powered YouTube Shorts automation) and **MeetMind** (evidence-grounded meeting intelligence with typed LLM contracts and hybrid evals).
-- **98.22% validation accuracy** on a real-time Indian Sign Language classifier, at **~18 ms per prediction**.
+- Built **Shortify** (AI-powered YouTube Shorts automation), **ORbit** (WebRTC 1:1 realtime platform), **MeetMind** (evidence-grounded meeting intelligence), and **ISL Translator** (**98.22% validation accuracy** at **~18 ms per prediction**).
 - **AIR 33 in AFCAT 1 2026**, recommended by **1 AFSB Dehradun**.
 
 <p align="center">
@@ -66,33 +96,6 @@
 | `JavaScript` | 4.0% | 128,404 bytes |
 | `CSS` | 1.0% | 31,503 bytes |
 | `Kotlin` · `C++` · `Ruby` · `Swift` · `Objective-C` · `Dockerfile` · `HTML` · `CMake` · `Objective-C++` · `PowerShell` · `Batchfile` | 0.9% | 29,212 bytes |
-
-</details>
-
-<p align="center">
-  <img src="./assets/divider.svg" alt="" width="100%" />
-</p>
-
-### Featured Projects
-
-| Stage | Project | Stack | Overview |
-| :--- | :--- | :--- | :--- |
-| `01` | **[Shortify](https://github.com/Abhyodaya1/Shortify)** | `Python` · `TypeScript` · `FFmpeg` | AI-powered YouTube Shorts automation. Turns long videos into ready-to-publish shorts with clip discovery, transcript-based hooks, captions, SEO metadata, custom styles, and FFmpeg rendering. |
-| `02` | **[MeetMind](https://github.com/Abhyodaya1/MeetMind)** | `Python` · `Pydantic` · `Whisper` · `RAG` | Evidence-grounded meeting intelligence. Turns meeting audio and visual material into summaries, decisions, action items with owners, speaker-attributed transcripts, and cross-meeting Q&A with hybrid evals. |
-| `03` | **[ORbit](https://github.com/Abhyodaya1/ORbit)** | `Next.js` · `Node.js` · `WebRTC` · `Docker` | Private 1:1 platform with peer-to-peer audio/video, synchronized multiplayer games, and chat, built for low-latency sync and resilient reconnects on OCI. |
-| `04` | **[ISL Translator](https://github.com/Abhyodaya1/ISLTranslator.app)** | `Python` · `MediaPipe` · `MobileNetV2` · `Flask` | Real-time Indian Sign Language translation. MediaPipe hand landmarks feed a fine-tuned MobileNetV2 classifier: 98.22% validation accuracy and ~18 ms per prediction. |
-| `05` | **[FlightOps](https://github.com/Abhyodaya1/node_js_project)** | `Node.js` · `MySQL` · `MongoDB` · `Redis` | Airline reservation backend split into microservices, with a hybrid SQL/NoSQL data tier, centralized API routing, and Redis rate limiting. |
-| `06` | **[FrameFlow](https://github.com/Abhyodaya1/FrameFlow)** | `React Native` · `TypeScript` · `PostgreSQL` | Video-sharing mobile app with virtualized feeds, smooth playback, JWT auth, media compression, and cloud storage. |
-
-<details>
-  <summary>Explore architecture &amp; engineering notes for each stage</summary>
-
-- **Stage 01 · Shortify:** Combines AI-driven clip discovery, transcript-based hook generation, intelligent captions, SEO-optimized metadata, customizable video styles, and high-performance FFmpeg rendering.
-- **Stage 02 · MeetMind:** Typed Pydantic contracts at every stage, prompt-aware token chunking, deterministic evidence validation & repair, cross-meeting RAG with speaker/meeting filters, and separate hybrid evals (`25/25` tests passing).
-- **Stage 03 · ORbit:** Peer-to-peer WebRTC media paired with Socket.IO state synchronization, resilient reconnect pipelines, and Dockerized deployment on Oracle Cloud Infrastructure.
-- **Stage 04 · ISL Translator:** MediaPipe hand-landmark extraction paired with a fine-tuned MobileNetV2 classifier (`98.22%` validation accuracy, `~18 ms` inference), served via Flask and React.
-- **Stage 05 · FlightOps:** Microservice boundaries for booking workflows and concurrency, combining MySQL + MongoDB with centralized API routing and Redis rate limiting.
-- **Stage 06 · FrameFlow:** Mobile-first video feed built with virtualized lists, smooth playback, JWT authentication, media compression, and cloud storage.
 
 </details>
 
