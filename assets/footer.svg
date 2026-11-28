@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 96" width="100%" height="96" fill="none">
+  <defs>
+    <linearGradient id="waveGrad1" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <path stroke="url(#waveGrad1)" stroke-width="1.5" fill="none">
+    <animate attributeName="d"
+      values="M0,48 C225,20 350,76 450,48 C550,20 675,76 900,48;
+              M0,48 C225,76 350,20 450,48 C550,76 675,20 900,48;
+              M0,48 C225,20 350,76 450,48 C550,20 675,76 900,48"
+      dur="7s" repeatCount="indefinite" />
+  </path>
+
+  <path stroke="url(#waveGrad2)" stroke-width="1" fill="none">
+    <animate attributeName="d"
+      values="M0,52 C200,74 370,26 450,52 C530,74 700,26 900,52;
+              M0,52 C200,26 370,74 450,52 C530,26 700,74 900,52;
+              M0,52 C200,74 370,26 450,52 C530,74 700,26 900,52"
+      dur="9s" repeatCount="indefinite" />
+  </path>
+
+  <text x="450" y="82" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-style="italic" fill="#64748B">
+    "Sometimes I build things that don't need to exist — experiments, systems internals, and whatever I'm curious about."
+  </text>
+</svg>

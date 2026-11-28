@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="100%" height="260" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="50%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+
+    <radialGradient id="glowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 70) rotate(35) scale(340 200)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(740 190) rotate(-20) scale(320 200)">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="nameGrad" x1="64" y1="90" x2="620" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="60%" stop-color="#E2E8F0" />
+      <stop offset="100%" stop-color="#94A3B8" />
+    </linearGradient>
+
+    <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.45" />
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="898" height="258" rx="18" />
+    </clipPath>
+  </defs>
+
+  <!-- Base Card -->
+  <g clip-path="url(#cardClip)">
+    <rect x="1" y="1" width="898" height="258" rx="18" fill="url(#bgGrad)" />
+    <rect x="1" y="1" width="898" height="258" rx="18" fill="url(#grid)" />
+    <rect x="1" y="1" width="898" height="258" rx="18" fill="url(#glowLeft)" />
+    <rect x="1" y="1" width="898" height="258" rx="18" fill="url(#glowRight)" />
+
+    <!-- Animated Orbital / Radar Geometry on Right -->
+    <g transform="translate(730, 130)">
+      <circle r="92" stroke="#1E293B" stroke-width="1" stroke-dasharray="4 6">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="36s" repeatCount="indefinite" />
+      </circle>
+      <circle r="64" stroke="#334155" stroke-width="1" stroke-dasharray="10 6">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="24s" repeatCount="indefinite" />
+      </circle>
+      <circle r="36" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.2" />
+
+      <!-- Orbiting Nodes -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite" />
+        <circle cx="64" cy="0" r="3.5" fill="#38BDF8" />
+        <circle cx="64" cy="0" r="7" fill="#38BDF8" fill-opacity="0.2" />
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="180" to="-180" dur="22s" repeatCount="indefinite" />
+        <circle cx="92" cy="0" r="3" fill="#818CF8" />
+        <circle cx="92" cy="0" r="6" fill="#818CF8" fill-opacity="0.2" />
+      </g>
+
+      <!-- Center Pulse -->
+      <circle r="5" fill="#38BDF8" fill-opacity="0.85" />
+      <circle r="5" stroke="#38BDF8" stroke-width="1.5" fill="none">
+        <animate attributeName="r" values="5;24;5" dur="3.6s" repeatCount="indefinite" />
+        <animate attributeName="stroke-opacity" values="0.7;0;0.7" dur="3.6s" repeatCount="indefinite" />
+      </circle>
+    </g>
+
+    <!-- Top Status Pill -->
+    <g transform="translate(56, 48)">
+      <rect x="0" y="0" width="236" height="28" rx="14" fill="#0F172A" stroke="#1E293B" stroke-width="1" />
+      <circle cx="16" cy="14" r="4" fill="#34D399">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="16" cy="14" r="4" stroke="#34D399" stroke-width="1" fill="none">
+        <animate attributeName="r" values="4;10;4" dur="2.2s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0.6;0;0.6" dur="2.2s" repeatCount="indefinite" />
+      </circle>
+      <text x="30" y="18.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" letter-spacing="0.4" fill="#94A3B8">
+        BUILDING SYSTEMS &amp; AI TOOLS
+      </text>
+    </g>
+
+    <!-- Main Title -->
+    <text x="56" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.8" fill="url(#nameGrad)">
+      Abhyodaya Pratap Singh
+    </text>
+
+    <!-- Subtitle -->
+    <text x="56" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" letter-spacing="0.2" fill="#94A3B8">
+      Software Engineer  ·  Developer Tools  ·  Realtime Systems  ·  AI
+    </text>
+
+    <!-- Highlight Pill: AIR 33 AFCAT 2 2026 -->
+    <g transform="translate(56, 188)">
+      <rect x="0" y="0" width="290" height="30" rx="8" fill="#111C2D" stroke="#1D4ED8" stroke-opacity="0.45" stroke-width="1" />
+      <text x="14" y="19.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#60A5FA">
+        AIR 33 · AFCAT 2 2026 · 1 AFSB DEHRADUN
+      </text>
+    </g>
+
+    <!-- Animated Bottom Accent Sweep -->
+    <rect x="-260" y="256.5" width="260" height="2" fill="url(#lineGrad)">
+      <animate attributeName="x" values="-260;960" dur="5.5s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  <!-- Crisp Border -->
+  <rect x="1" y="1" width="898" height="258" rx="18" stroke="#1E293B" stroke-width="1.2" />
+</svg>
